@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="لوغو ألو شواء 24 — الطعم قبل كل شيء">
+<style>@font-face{font-family:'Cairo';font-style:normal;font-weight:400;src:url('../fonts/Cairo-400-normal-0.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;font-display:swap;}@font-face{font-family:'Cairo';font-style:normal;font-weight:400;src:url('../fonts/Cairo-400-normal-2.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;font-display:swap;}@font-face{font-family:'Cairo';font-style:normal;font-weight:700;src:url('../fonts/Cairo-700-normal-6.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;font-display:swap;}@font-face{font-family:'Cairo';font-style:normal;font-weight:700;src:url('../fonts/Cairo-700-normal-8.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;font-display:swap;}@font-face{font-family:'Cairo';font-style:normal;font-weight:800;src:url('../fonts/Cairo-800-normal-9.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;font-display:swap;}@font-face{font-family:'Cairo';font-style:normal;font-weight:800;src:url('../fonts/Cairo-800-normal-11.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;font-display:swap;}@font-face{font-family:'Cairo';font-style:normal;font-weight:900;src:url('../fonts/Cairo-900-normal-12.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;font-display:swap;}@font-face{font-family:'Cairo';font-style:normal;font-weight:900;src:url('../fonts/Cairo-900-normal-14.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;font-display:swap;}@font-face{font-family:'Tajawal';font-style:normal;font-weight:700;src:url('../fonts/Tajawal-700-normal-2.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;font-display:swap;}@font-face{font-family:'Tajawal';font-style:normal;font-weight:700;src:url('../fonts/Tajawal-700-normal-3.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;font-display:swap;}@font-face{font-family:'Tajawal';font-style:normal;font-weight:800;src:url('../fonts/Tajawal-800-normal-4.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;font-display:swap;}@font-face{font-family:'Tajawal';font-style:normal;font-weight:800;src:url('../fonts/Tajawal-800-normal-5.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;font-display:swap;}@font-face{font-family:'Tajawal';font-style:normal;font-weight:500;src:url('../fonts/Tajawal-500-normal-0.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;font-display:swap;}@font-face{font-family:'Tajawal';font-style:normal;font-weight:500;src:url('../fonts/Tajawal-500-normal-1.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;font-display:swap;}@font-face{font-family:'Archivo';font-style:normal;font-weight:800;src:url('../fonts/Archivo-800-normal-17.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;font-display:swap;}@font-face{font-family:'Archivo';font-style:normal;font-weight:900;src:url('../fonts/Archivo-900-normal-20.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;font-display:swap;}</style>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="36%" r="74%">
+      <stop offset="0" stop-color="#33170f"></stop>
+      <stop offset="48%" stop-color="#180f0b"></stop>
+      <stop offset="100%" stop-color="#070505"></stop>
+    </radialGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#FFC21A" stop-opacity=".20"></stop>
+      <stop offset="70%" stop-color="#FF6A00" stop-opacity=".05"></stop>
+      <stop offset="100%" stop-color="#FF6A00" stop-opacity="0"></stop>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF8CE"></stop>
+      <stop offset="20%" stop-color="#FFDD5E"></stop>
+      <stop offset="44%" stop-color="#FFB300"></stop>
+      <stop offset="66%" stop-color="#EE9200"></stop>
+      <stop offset="84%" stop-color="#FFD24A"></stop>
+      <stop offset="100%" stop-color="#FFF1A6"></stop>
+    </linearGradient>
+    <linearGradient id="goldRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFBE2"></stop>
+      <stop offset="16%" stop-color="#FFD75A"></stop>
+      <stop offset="38%" stop-color="#D89700"></stop>
+      <stop offset="56%" stop-color="#FFF0A8"></stop>
+      <stop offset="74%" stop-color="#C98200"></stop>
+      <stop offset="88%" stop-color="#FFDD6A"></stop>
+      <stop offset="100%" stop-color="#FFF6C4"></stop>
+    </linearGradient>
+    <linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"></stop>
+      <stop offset="72%" stop-color="#FBF3E4"></stop>
+      <stop offset="100%" stop-color="#E9DCC6"></stop>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF4B42"></stop>
+      <stop offset="60%" stop-color="#DC1E24"></stop>
+      <stop offset="100%" stop-color="#A50F14"></stop>
+    </linearGradient>
+    <linearGradient id="beak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD84A"></stop>
+      <stop offset="60%" stop-color="#FFB300"></stop>
+      <stop offset="100%" stop-color="#E08700"></stop>
+    </linearGradient>
+    <linearGradient id="hatGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"></stop>
+      <stop offset="70%" stop-color="#FAF3E7"></stop>
+      <stop offset="100%" stop-color="#E4D6BF"></stop>
+    </linearGradient>
+    <radialGradient id="feather" cx="38%" cy="28%" r="80%">
+      <stop offset="0" stop-color="#FFFFFF"></stop>
+      <stop offset="65%" stop-color="#FBF4E8"></stop>
+      <stop offset="100%" stop-color="#E8DAC3"></stop>
+    </radialGradient>
+    <linearGradient id="bun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6C46B"></stop>
+      <stop offset="60%" stop-color="#E2A143"></stop>
+      <stop offset="100%" stop-color="#C07C24"></stop>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2.2" fill="#FFC21A" opacity=".16"></circle>
+    </pattern>
+    <filter id="crispy" x="-30%" y="-30%" width="160%" height="160%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="2" seed="7" result="n"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="11" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+    </filter>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#000000" flood-opacity=".55"></feDropShadow>
+    </filter>
+    <clipPath id="disc"><circle cx="512" cy="512" r="503"></circle></clipPath>
+
+    <g id="headPuffs">
+      <ellipse cx="272" cy="242" rx="146" ry="126"></ellipse>
+      <ellipse cx="152" cy="288" rx="46" ry="40"></ellipse>
+      <ellipse cx="168" cy="326" rx="35" ry="31"></ellipse>
+      <ellipse cx="200" cy="354" rx="27" ry="24"></ellipse>
+      <ellipse cx="262" cy="344" rx="98" ry="46"></ellipse>
+    </g>
+    <g id="combLobes">
+      <circle cx="356" cy="140" r="52"></circle>
+      <circle cx="414" cy="152" r="48"></circle>
+      <circle cx="448" cy="200" r="40"></circle>
+      <circle cx="424" cy="240" r="32"></circle>
+    </g>
+    <g id="hatPuffs">
+      <circle cx="132" cy="112" r="46"></circle>
+      <circle cx="178" cy="78" r="56"></circle>
+      <circle cx="240" cy="72" r="58"></circle>
+      <circle cx="292" cy="96" r="46"></circle>
+      <circle cx="312" cy="128" r="32"></circle>
+      <circle cx="158" cy="124" r="38"></circle>
+    </g>
+    <g id="chickenPiece">
+      <path d="M -54 4 C -62 -30 -30 -50 -8 -42 C 6 -66 44 -58 50 -32 C 74 -22 72 14 50 26 C 42 50 6 54 -10 40 C -34 52 -58 32 -54 4 Z" fill="#B96C17" stroke="#4b2705" stroke-width="6"></path>
+      <path d="M -44 -8 C -46 -30 -22 -42 -6 -34 C 4 -50 30 -44 34 -26 C 48 -18 46 2 32 8 C 26 24 4 26 -6 16 C -24 24 -42 12 -44 -8 Z" fill="#DC9433" opacity=".78"></path>
+      <g fill="#8C4C11" opacity=".75">
+        <circle cx="-24" cy="-6" r="4"></circle><circle cx="-4" cy="16" r="5"></circle><circle cx="20" cy="-16" r="4"></circle>
+        <circle cx="30" cy="14" r="4"></circle><circle cx="-30" cy="18" r="3.5"></circle><circle cx="6" cy="-24" r="3.5"></circle>
+      </g>
+      <g fill="#FFD88A" opacity=".95">
+        <circle cx="-12" cy="-20" r="4"></circle><circle cx="14" cy="2" r="4"></circle><circle cx="-18" cy="8" r="3.5"></circle>
+        <circle cx="34" cy="2" r="3"></circle><circle cx="-2" cy="30" r="3"></circle>
+      </g>
+    </g>
+    <g id="star">
+      <path d="M 0 -27 L 7.4 -8.2 L 27 -8.2 L 11.2 3.2 L 17.3 22.2 L 0 11.4 L -17.3 22.2 L -11.2 3.2 L -27 -8.2 L -7.4 -8.2 Z"></path>
+    </g>
+  </defs>
+
+  <!-- sticker base -->
+  <circle cx="512" cy="512" r="512" fill="#ffffff"></circle>
+  <circle cx="512" cy="512" r="502" fill="#0a0706"></circle>
+
+  <g clip-path="url(#disc)">
+    <rect width="1024" height="1024" fill="url(#bg)"></rect>
+    <circle cx="512" cy="460" r="440" fill="url(#glow)"></circle>
+    <rect width="1024" height="1024" fill="url(#dots)" opacity=".55"></rect>
+    <!-- subtle rays -->
+    <g stroke="#FFC21A" stroke-width="9" opacity=".05">
+      <path d="M 512 512 L 512 -40"></path><path d="M 512 512 L 980 -40"></path><path d="M 512 512 L 1064 512"></path>
+      <path d="M 512 512 L 1064 1064"></path><path d="M 512 512 L 512 1064"></path><path d="M 512 512 L -40 1064"></path>
+      <path d="M 512 512 L -40 512"></path><path d="M 512 512 L -40 -40"></path>
+    </g>
+  </g>
+
+  <!-- rings -->
+  <circle cx="512" cy="512" r="486" fill="none" stroke="url(#goldRing)" stroke-width="22"></circle>
+  <circle cx="512" cy="512" r="499" fill="none" stroke="#ffffff" stroke-width="5" opacity=".55"></circle>
+  <circle cx="512" cy="512" r="466" fill="none" stroke="#c4141a" stroke-width="8" opacity=".9"></circle>
+
+  <g clip-path="url(#disc)">
+
+    <!-- ============ MASCOT ============ -->
+    <!-- steam -->
+    <g transform="translate(6 -26)" fill="none" stroke="#E7F1FA" stroke-width="9" stroke-linecap="round" opacity=".38">
+      <path d="M 712 152 C 690 122 726 104 706 70"></path>
+      <path d="M 762 140 C 740 106 778 90 758 54"></path>
+      <path d="M 812 132 C 792 104 824 88 806 60"></path>
+    </g>
+
+    <!-- body -->
+    <path d="M 92 572 L 102 474 Q 116 404 204 388 L 372 388 Q 442 404 458 502 L 466 572 Z" fill="#1a1310" stroke="#0a0705" stroke-width="10" stroke-linejoin="round"></path>
+    <!-- jacket piping + buttons -->
+    <path d="M 212 404 Q 238 476 240 572" stroke="#d21f24" stroke-width="12" fill="none" stroke-linecap="round"></path>
+    <path d="M 356 402 Q 332 476 330 572" stroke="#d21f24" stroke-width="12" fill="none" stroke-linecap="round"></path>
+    <g fill="#e02424" stroke="#0a0705" stroke-width="4">
+      <circle cx="258" cy="460" r="9"></circle><circle cx="314" cy="460" r="9"></circle>
+      <circle cx="256" cy="512" r="9"></circle><circle cx="312" cy="512" r="9"></circle>
+    </g>
+
+    <!-- comb (behind head) -->
+    <use href="#combLobes" fill="#0a0705" stroke="#0a0705" stroke-width="22"></use>
+    <use href="#combLobes" fill="url(#red)"></use>
+    <path d="M 358 118 Q 400 96 436 128" stroke="#9E1015" stroke-width="9" fill="none" opacity=".65"></path>
+    <path d="M 396 186 Q 436 180 452 208" stroke="#9E1015" stroke-width="8" fill="none" opacity=".55"></path>
+
+    <!-- head -->
+    <use href="#headPuffs" fill="#0a0705" stroke="#0a0705" stroke-width="20"></use>
+    <use href="#headPuffs" fill="url(#feather)"></use>
+    <ellipse cx="268" cy="360" rx="86" ry="24" fill="#E3D5BE" opacity=".6"></ellipse>
+
+    <!-- cheek + eyes -->
+    <ellipse cx="238" cy="292" rx="30" ry="18" fill="#F3B9A0" opacity=".5"></ellipse>
+    <ellipse cx="266" cy="226" rx="38" ry="47" fill="#ffffff" stroke="#0a0705" stroke-width="9"></ellipse>
+    <ellipse cx="348" cy="230" rx="36" ry="44" fill="#ffffff" stroke="#0a0705" stroke-width="9"></ellipse>
+    <circle cx="281" cy="238" r="17" fill="#120b08"></circle>
+    <circle cx="363" cy="241" r="16" fill="#120b08"></circle>
+    <circle cx="287" cy="230" r="6" fill="#ffffff"></circle>
+    <circle cx="369" cy="234" r="5.5" fill="#ffffff"></circle>
+    <path d="M 222 178 Q 262 156 304 174" stroke="#140c08" stroke-width="14" fill="none" stroke-linecap="round"></path>
+    <path d="M 316 168 Q 352 150 390 172" stroke="#140c08" stroke-width="14" fill="none" stroke-linecap="round"></path>
+
+    <!-- beak -->
+    <path d="M 356 258 Q 428 246 488 286 Q 468 308 428 314 Q 390 320 360 312 Z" fill="url(#beak)" stroke="#0a0705" stroke-width="10" stroke-linejoin="round"></path>
+    <ellipse cx="414" cy="280" rx="7" ry="4.5" fill="#A96A00"></ellipse>
+    <path d="M 362 312 Q 424 314 478 318 Q 466 370 424 386 Q 382 398 360 374 Z" fill="#5c0b10" stroke="#0a0705" stroke-width="10" stroke-linejoin="round"></path>
+    <ellipse cx="410" cy="360" rx="31" ry="18" fill="#E85450"></ellipse>
+    <path d="M 360 372 Q 414 384 456 372 Q 440 406 398 408 Q 366 404 360 390 Z" fill="url(#beak)" stroke="#0a0705" stroke-width="10" stroke-linejoin="round"></path>
+    <!-- wattle -->
+    <path d="M 318 400 C 330 376 362 376 368 398 C 384 410 380 442 358 452 C 338 460 314 442 316 418 Z" fill="url(#red)" stroke="#0a0705" stroke-width="10" stroke-linejoin="round"></path>
+
+    <!-- chef hat -->
+    <g transform="translate(22 14) translate(212 128) rotate(-14) scale(.92) translate(-212 -128)">
+      <rect x="112" y="118" width="196" height="52" rx="16" fill="url(#hatGrad)" stroke="#0a0705" stroke-width="11"></rect>
+      <use href="#hatPuffs" fill="#0a0705" stroke="#0a0705" stroke-width="20"></use>
+      <use href="#hatPuffs" fill="url(#hatGrad)"></use>
+      <path d="M 186 102 Q 222 130 266 104" stroke="#DFD1BA" stroke-width="10" fill="none" opacity=".85" stroke-linecap="round"></path>
+      <path d="M 126 138 L 288 138" stroke="#D8C8AE" stroke-width="7" opacity=".7" stroke-linecap="round"></path>
+    </g>
+
+    <!-- thumbs-up wing -->
+    <g>
+      <path d="M 214 512 Q 168 484 140 442" stroke="#0a0705" stroke-width="96" fill="none" stroke-linecap="round"></path>
+      <path d="M 214 512 Q 168 484 140 442" stroke="#1c1512" stroke-width="80" fill="none" stroke-linecap="round"></path>
+      <ellipse cx="148" cy="436" rx="44" ry="28" fill="url(#red)" stroke="#0a0705" stroke-width="9" transform="rotate(-38 148 436)"></ellipse>
+      <g transform="rotate(-10 110 402)">
+        <rect x="58" y="358" width="108" height="100" rx="42" fill="url(#white)" stroke="#0a0705" stroke-width="10"></rect>
+        <rect x="74" y="282" width="48" height="104" rx="24" fill="url(#white)" stroke="#0a0705" stroke-width="10"></rect>
+        <path d="M 96 408 q 8 20 4 38" stroke="#C9B89C" stroke-width="6" fill="none" stroke-linecap="round"></path>
+        <path d="M 120 412 q 8 20 4 36" stroke="#C9B89C" stroke-width="6" fill="none" stroke-linecap="round"></path>
+        <path d="M 74 330 q -16 4 -18 22" stroke="#C9B89C" stroke-width="6" fill="none" stroke-linecap="round"></path>
+      </g>
+    </g>
+
+    <!-- right wing holding tray -->
+    <path d="M 420 476 Q 526 474 596 404" stroke="#0a0705" stroke-width="62" fill="none" stroke-linecap="round"></path>
+    <path d="M 420 476 Q 526 474 596 404" stroke="#FBF3E6" stroke-width="44" fill="none" stroke-linecap="round"></path>
+    <ellipse cx="602" cy="398" rx="44" ry="28" fill="#FBF3E6" stroke="#0a0705" stroke-width="9" transform="rotate(-32 602 398)"></ellipse>
+
+    <!-- tray -->
+    <g transform="translate(6 -26) rotate(-5 752 344)">
+      <ellipse cx="752" cy="360" rx="238" ry="38" fill="#2c3037" stroke="#0c0d0f" stroke-width="7"></ellipse>
+      <ellipse cx="752" cy="344" rx="238" ry="38" fill="#15171b" stroke="#5a616a" stroke-width="5"></ellipse>
+      <path d="M 536 360 Q 752 410 968 360" stroke="#9AA2AA" stroke-width="6" fill="none" opacity=".85"></path>
+      <path d="M 540 338 Q 600 320 660 316" stroke="#454B53" stroke-width="6" fill="none" opacity=".7"></path>
+    </g>
+
+    <!-- fries -->
+    <g transform="translate(832 210) rotate(-7)">
+      <g stroke="#8a5a00" stroke-width="5" fill="#FFD23F">
+        <rect x="-38" y="-138" width="23" height="92" rx="10" transform="rotate(-15 -26 -92)"></rect>
+        <rect x="-12" y="-150" width="23" height="104" rx="10" transform="rotate(-4 0 -100)"></rect>
+        <rect x="14" y="-142" width="23" height="96" rx="10" transform="rotate(7 26 -94)"></rect>
+        <rect x="38" y="-130" width="21" height="86" rx="10" transform="rotate(16 48 -88)"></rect>
+        <rect x="-62" y="-118" width="21" height="78" rx="10" transform="rotate(-28 -52 -80)"></rect>
+      </g>
+      <path d="M -52 -62 L 52 -62 L 40 74 L -40 74 Z" fill="url(#red)" stroke="#0a0705" stroke-width="9" stroke-linejoin="round"></path>
+      <path d="M -47 -26 L 47 -26" stroke="#FFC21A" stroke-width="11"></path>
+      <circle cx="0" cy="22" r="18" fill="#FFC21A" stroke="#8a5a00" stroke-width="4"></circle>
+      <path d="M -8 22 q 8 -10 16 0 q -8 10 -16 0" fill="#8a5a00" opacity=".5"></path>
+    </g>
+
+    <!-- burger -->
+    <g transform="translate(918 232) rotate(4)">
+      <path d="M -74 44 Q -78 80 -38 84 L 40 84 Q 78 80 74 44 Z" fill="url(#bun)" stroke="#0a0705" stroke-width="9"></path>
+      <rect x="-80" y="20" width="160" height="30" rx="15" fill="#5E3015" stroke="#0a0705" stroke-width="8"></rect>
+      <g fill="#8C4A20" opacity=".8">
+        <circle cx="-46" cy="35" r="4"></circle><circle cx="-10" cy="33" r="3.5"></circle><circle cx="28" cy="36" r="4"></circle><circle cx="56" cy="32" r="3"></circle>
+      </g>
+      <path d="M -82 18 L 82 18 L 76 34 Q 60 42 46 30 Q 24 48 6 32 Q -14 44 -30 30 Q -52 46 -68 30 Z" fill="#FFC21A" stroke="#9E6A00" stroke-width="5" stroke-linejoin="round"></path>
+      <path d="M -84 8 Q -70 -8 -53 4 Q -36 -8 -18 4 Q 0 -8 18 4 Q 36 -8 53 4 Q 70 -8 84 8 Q 72 22 52 16 Q 30 26 10 16 Q -12 26 -32 16 Q -56 24 -72 14 Z" fill="#5BBF4A" stroke="#2F6B25" stroke-width="5" stroke-linejoin="round"></path>
+      <rect x="-76" y="-6" width="152" height="15" rx="7" fill="#E63946" stroke="#8C1620" stroke-width="5"></rect>
+      <path d="M -82 0 Q -86 -62 -40 -78 Q 0 -92 40 -78 Q 86 -62 82 0 Z" fill="url(#bun)" stroke="#0a0705" stroke-width="9"></path>
+      <path d="M -62 -40 Q -40 -64 0 -68 Q 34 -66 56 -46" stroke="#F9DEA8" stroke-width="8" fill="none" opacity=".8" stroke-linecap="round"></path>
+      <g fill="#FFF3D2">
+        <ellipse cx="-42" cy="-52" rx="8" ry="5" transform="rotate(-18 -42 -52)"></ellipse>
+        <ellipse cx="-8" cy="-64" rx="8" ry="5" transform="rotate(8 -8 -64)"></ellipse>
+        <ellipse cx="28" cy="-58" rx="8" ry="5" transform="rotate(-6 28 -58)"></ellipse>
+        <ellipse cx="54" cy="-42" rx="7" ry="4.5" transform="rotate(20 54 -42)"></ellipse>
+        <ellipse cx="-24" cy="-40" rx="7" ry="4.5" transform="rotate(-10 -24 -40)"></ellipse>
+      </g>
+    </g>
+
+    <!-- fried chicken -->
+    <use href="#chickenPiece" transform="translate(608 242) rotate(-12) scale(1.02)" filter="url(#crispy)"></use>
+    <use href="#chickenPiece" transform="translate(682 212) rotate(9) scale(.98)" filter="url(#crispy)"></use>
+    <use href="#chickenPiece" transform="translate(734 266) rotate(-4) scale(.8)" filter="url(#crispy)"></use>
+    <use href="#chickenPiece" transform="translate(656 278) rotate(6) scale(.72)" filter="url(#crispy)"></use>
+
+    <!-- ============ TEXT ============ -->
+    <g font-family="Cairo, Tajawal, sans-serif" font-weight="900" text-anchor="middle">
+
+      <!-- phone icon -->
+      <g transform="translate(884 456) rotate(4) scale(1.08) translate(-50 -50)" fill="url(#gold)" stroke="#0a0705" stroke-width="6.5" stroke-linejoin="round">
+        <path d="M 22 8 C 14 8 8 16 9 25 C 12 55 45 88 75 91 C 84 92 92 86 92 78 L 92 64 C 92 58 87 54 81 56 L 66 62 C 61 64 58 68 56 73 C 44 67 33 56 27 44 C 32 42 36 39 38 34 L 44 19 C 46 13 42 8 36 8 Z"></path>
+        <g fill="none" stroke="#0a0705" stroke-width="0">
+          <path d="M 62 -6 q 22 6 32 28" stroke="#0a0705" stroke-width="13" stroke-linecap="round"></path>
+          <path d="M 62 -6 q 22 6 32 28" stroke="url(#gold)" stroke-width="6.5" stroke-linecap="round"></path>
+          <path d="M 70 -26 q 34 10 48 44" stroke="#0a0705" stroke-width="13" stroke-linecap="round"></path>
+          <path d="M 70 -26 q 34 10 48 44" stroke="url(#gold)" stroke-width="6.5" stroke-linecap="round"></path>
+        </g>
+      </g>
+
+      <!-- spark marks -->
+      <g transform="translate(540 132) rotate(8) scale(.92)" fill="url(#gold)" stroke="#0a0705" stroke-width="7" stroke-linejoin="round">
+        <rect x="-11" y="-66" width="22" height="66" rx="11"></rect>
+        <rect x="-64" y="-11" width="66" height="22" rx="11"></rect>
+        <rect x="30" y="-34" width="22" height="66" rx="11" transform="rotate(38 41 -1)"></rect>
+      </g>
+
+      <!-- Allo -->
+      <text x="552" y="494" font-size="172" fill="#9E1015" stroke="#9E1015" stroke-width="34" stroke-linejoin="round" transform="rotate(-4 552 494)" opacity=".95">Allo</text>
+      <text x="544" y="476" font-size="172" fill="url(#white)" stroke="#120a07" stroke-width="23" paint-order="stroke fill" stroke-linejoin="round" transform="rotate(-4 544 476)">Allo</text>
+
+      <!-- Chouaa -->
+      <text x="508" y="726" font-size="232" fill="#A50F15" stroke="#A50F15" stroke-width="36" stroke-linejoin="round" transform="rotate(-4 508 726)" opacity=".9">Chouaa</text>
+      <text x="500" y="710" font-size="232" fill="url(#gold)" stroke="#120a07" stroke-width="28" paint-order="stroke fill" stroke-linejoin="round" transform="rotate(-4 500 710)">Chouaa</text>
+
+      <!-- 24 -->
+      <text x="486" y="846" font-size="186" fill="#160b08" stroke="#160b08" stroke-width="28" transform="rotate(-3 486 846)">24</text>
+      <text x="478" y="832" font-size="186" fill="url(#white)" stroke="#C4141A" stroke-width="17" paint-order="stroke fill" transform="rotate(-3 478 832)">24</text>
+
+      <!-- tagline -->
+      <text x="512" y="920" font-family="Tajawal, Cairo, sans-serif" font-weight="800" font-size="46" fill="#FFFFFF" letter-spacing="0.5">الطعم قبل كل شيء</text>
+      <path d="M 372 946 Q 512 962 654 942" stroke="url(#gold)" stroke-width="8" fill="none" stroke-linecap="round"></path>
+    </g>
+
+    <!-- sparkles + cutlery -->
+    <use href="#star" transform="translate(196 862) scale(1.15)" fill="url(#gold)"></use>
+    <use href="#star" transform="translate(150 596) scale(.6)" fill="url(#gold)" opacity=".95"></use>
+
+    <g transform="translate(812 866) rotate(-14) scale(.88)" fill="url(#gold)" stroke="#0a0705" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <!-- fork -->
+      <g transform="translate(-28 -8)">
+        <rect x="-4" y="-6" width="9" height="92" rx="4"></rect>
+        <rect x="-15" y="-26" width="7" height="40" rx="3"></rect>
+        <rect x="-3.5" y="-30" width="7" height="44" rx="3"></rect>
+        <rect x="8" y="-26" width="7" height="40" rx="3"></rect>
+        <path d="M -17 -24 q 17 -12 34 0 l 0 8 q -17 -8 -34 0 z"></path>
+      </g>
+      <!-- spoon -->
+      <g transform="translate(26 -6) rotate(16)">
+        <rect x="-4" y="18" width="9" height="70" rx="4"></rect>
+        <ellipse cx="0.5" cy="-6" rx="23" ry="31"></ellipse>
+      </g>
+    </g>
+  </g>
+
+  <!-- top highlight -->
+  <circle cx="512" cy="512" r="488" fill="none" stroke="#ffffff" stroke-width="2" opacity=".35"></circle>
+</svg>
